@@ -1,0 +1,354 @@
+{
+    "FR": {
+        "TextSeuilBefore": "DÈS",
+        "TextSeuilAfter": "€ HT D'ACHAT",
+        "TextMoreDetails": "Voir les détails",
+        "TextAddedToCart": "Vous avez choisi ce cadeau",
+        "TextCopyCode": "Code à saisir dans la page du panier",
+        "TextCopied": "Copié !",
+        "TextError": "Une erreur est survenue.",
+        "CtaAddPromoCode": "Choisir",
+        "UpsellTextBefore": "Plus que",
+        "UpsellTextAfter": "pour débloquer ce cadeau",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": "&nbsp;€ HT",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "Basket": {
+            "OutOfStockDesc": "En rupture : Victimes de leur succès.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "ES": {
+        "TextSeuilBefore" : "POR SU PEDIDO<br/>A PARTIR DE",
+        "TextSeuilAfter" : "€ (SIN IVA)",
+        "TextMoreDetails" : "Saber más",
+        "TextAddedToCart" : "Ha elegido este regalo",
+        "TextCopyCode": "Indique el código promocional",
+        "TextCopied": "¡Copiado!",
+        "TextError": "Ocurrió un error.",
+        "CtaAddPromoCode" : "ELEGIR",
+        "UpsellTextBefore" : "Por",
+        "UpsellTextAfter" : "más ¡Llévese este regalo!",
+        "UpsellPriceBefore" : "",
+        "UpsellPriceAfter" : "€ (SIN IVA)",
+        "CurrencyFormat" : ",",
+        "ModalConditions": "",
+        "ModalConditionsWithMentions": "",
+        "Basket" : {
+            "OutOfStockDesc" : "En rupture : Victime de son succès.",
+            "LockedIconName" : "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "IT": {
+        "TextSeuilBefore": "PER ORDINI A PARTIRE DA",
+        "TextSeuilAfter": "€ IVA ESCL.",
+        "TextMoreDetails": "Scopri di più",
+        "TextAddedToCart": "Avete scelto questo dono",
+        "TextCopyCode": "Utilizza il codice",
+        "TextCopied": "Copiato!",
+        "TextError": "Si è verificato un errore.",
+        "CtaAddPromoCode": "Scegli",
+        "UpsellTextBefore": "Rimangono solo",
+        "UpsellTextAfter": "per sbloccare questo regalo",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": "&nbsp;€ IVA escl.",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "ModalConditionsWithMentions": "",
+        "Basket": {
+            "OutOfStockDesc": "En rupture : Victimes de leur succès.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "DE": {
+        "TextSeuilBefore": "AB",
+        "TextSeuilAfter": "€ Bestellwert",
+        "TextMoreDetails": "Mehr Details",
+        "TextAddedToCart": "Sie haben dieses Geschenk ausgewählt",
+        "TextCopyCode": "Bitte den Aktionscode im Warenkorb eingeben:",
+        "TextCopied": "Kopiert !",
+        "TextError": "Ein Fehler ist aufgetreten.",
+        "CtaAddPromoCode": "AUSWÄHLEN",
+        "UpsellTextBefore": "Nur noch",
+        "UpsellTextAfter": "entfernt",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": "&nbsp;€",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "Basket": {
+            "OutOfStockDesc": "En rupture : Victimes de leur succès.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "AT": {
+        "TextSeuilBefore": "*AB",
+        "TextSeuilAfter": "€ Bestellwert",
+        "TextMoreDetails": "Mehr Details",
+        "TextAddedToCart": "Sie haben dieses Geschenk ausgewählt",
+        "TextCopyCode": "Bitte den Aktionscode im Warenkorb eingeben:",
+        "TextCopied": "Kopiert !",
+        "TextError": "Ein Fehler ist aufgetreten.",
+        "CtaAddPromoCode": "AUSWÄHLEN",
+        "UpsellTextBefore": "Nur noch",
+        "UpsellTextAfter": "entfernt",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": "&nbsp;€",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "Basket": {
+            "OutOfStockDesc": "En rupture : Victimes de leur succès.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "CHFR": {
+        "TextSeuilBefore" : "DÈS CHF",
+        "TextSeuilAfter" : ".- HT de commande",
+        "TextMoreDetails" : "Voir les détails",
+        "TextAddedToCart" : "Vous avez choisi ce cadeau",
+        "TextCopyCode": "Code :",
+        "TextCopied": "Copié !",
+        "TextError": "Une erreur est survenue.",
+        "CtaAddPromoCode" : "Choisir",
+        "UpsellTextBefore" : "Plus que",
+        "UpsellTextAfter" : "pour obtenir votre carte cadeau gratuit",
+        "UpsellPriceBefore" : "CHF&nbsp;",
+        "UpsellPriceAfter" : "",
+        "CurrencyFormat" : ".",
+        "ModalConditions": "",
+        "Basket" : {
+            "OutOfStockDesc" : "En rupture : Victimes de leur succès.",
+            "LockedIconName" : "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "CHDE": {
+        "TextSeuilBefore" : "AB CHF",
+        "TextSeuilAfter" : ".- exkl. MwSt.",
+        "TextMoreDetails" : "Voir les détails",
+        "TextAddedToCart" : "Sie haben sich für dieses Geschenk entschieden",
+        "TextCopyCode": "Aktionscode :",
+        "TextCopied": "Kopiert!",
+        "TextError": "Ein Fehler ist aufgetreten.",
+        "CtaAddPromoCode" : "AUSWÄHLEN",
+        "UpsellTextBefore" : "Nur noch",
+        "UpsellTextAfter" : "bis zur Gratis-Geschenkkarte",
+        "UpsellPriceBefore" : "CHF&nbsp;",
+        "UpsellPriceAfter" : "",
+        "CurrencyFormat" : ".",
+        "ModalConditions": "",
+        "Basket" : {
+            "OutOfStockDesc" : "En rupture : Victimes de leur succès.",
+            "LockedIconName" : "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "PT":{
+        "TextSeuilBefore": "PARA UMA ENCOMENDA<br/>SUPERIOR A",
+        "TextSeuilAfter": "€ (sem IVA)*",
+        "TextMoreDetails": "Ver detalhes",
+        "TextAddedToCart": "Escolheu esta promoção",
+        "TextCopyCode": "Indique o código promocional:",
+        "TextCopied": "Copiado!",
+        "TextError": "Ocorreu um erro.",
+        "CtaAddPromoCode": "ESCOLHER",
+        "UpsellTextBefore": "Faltam<br>",
+        "UpsellTextAfter": "para aproveitar esta promoção",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": "&nbsp;€ (sem IVA)",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "Basket": {
+            "OutOfStockDesc": "En rupture : Victimes de leur succès.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "NL": {
+        "TextSeuilBefore": "VANAF",
+        "TextSeuilAfter": " (EXCL. BTW) AANKOOP",
+        "TextMoreDetails": "Voir les détails",
+        "TextAddedToCart": "Je hebt dit geschenk gekozen",
+        "TextCopyCode": "Uw actiecode",
+        "TextCopied": "Copié !",
+        "TextError": "Er is een fout opgetreden.",
+        "PromocodeAdded": "De actiecode is toegevoegd aan uw winkelwagen!",
+        "PromocodeError": "Er is al een actiecode toegevoegd aan uw bestelling.<br> U kan de code wijzigen in uw winkelwagen. ",
+        "CtaAddPromoCode": "KIES DIT GESCHENK",
+        "UpsellTextBefore": "Nog ",
+        "UpsellTextAfter": "te gaan om dit cadeau te kiezen",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": "&nbsp;€ excl. btw …",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "Basket": {
+            "OutOfStockDesc": "En rupture : Victime de leur succès.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "PL": {
+        "TextSeuilBefore": "Od",
+        "TextSeuilAfter": "zł netto",
+        "TextMoreDetails": "Sprawdź szczegóły",
+        "TextAddedToCart": "Prezent dodany",
+        "TextCopyCode": "Kod promocyjny (do użycia w koszyku)",
+        "TextCopied": "Skopiuj",
+        "TextError": "Wystąpił błąd.",
+        "PromocodeAdded": "Kod promocyjny został dodany do koszyka!",
+        "PromocodeError": "Kod promocyjny został już dodany do Twojego zamówienia <br> Możesz go zmienić w koszyku",
+        "CtaAddPromoCode": "WYBIERZ",
+        "UpsellTextBefore": "Pozostało tylko",
+        "UpsellTextAfter": "aby otrzymać ten prezent",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": "zł,",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "Basket": {
+            "OutOfStockDesc": "En rupture : Victimes de leur succès.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "CZ": {
+        "TextSeuilBefore": "Při objednávce od",
+        "TextSeuilAfter": "Kč",
+        "TextMoreDetails": "Zjistit podrobnosti",
+        "TextAddedToCart": "VYBRAT",
+        "TextCopyCode": "PROMO KÓD",
+        "TextCopied": "Kód byl přidán",
+        "TextError": "Promo kód byl již přidán k vaší objednávce <br> Můžete ho změnit v košíku",
+        "PromocodeAdded": "Kód byl přidán",
+        "PromocodeError": "Promo kód byl již přidán k vaší objednávce <br> Můžete ho změnit v košíku",
+        "CtaAddPromoCode": "VYBRAT",
+        "UpsellTextBefore": "Pro získání dárku zbývá",
+        "UpsellTextAfter": "",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": "Kč",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "Basket": {
+            "OutOfStockDesc": "En rupture : Victimes de leur succès.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "DK": {
+        "TextSeuilBefore": "Ved køb over",
+        "TextSeuilAfter": "&nbsp;kr.",
+        "TextMoreDetails": "Se alle detaljer her",
+        "TextAddedToCart": "Du har valgt denne gave",
+        "TextCopyCode": "Tilføj gavekoden i kurven",
+        "TextCopied": "Kopier!",
+        "TextError": "Der er opstået en fejl..",
+        "CtaAddPromoCode": "Tilføj gaven!",
+        "UpsellTextBefore": "Du mangler kun",
+        "UpsellTextAfter": "for at få denne gave",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": "&nbsp;kr.",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "Basket": {
+            "OutOfStockDesc": "En rupture : Victimes de leur succès.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "NO": {
+        "TextSeuilBefore": "Ved kjøp over",
+        "TextSeuilAfter": " kr",
+        "TextMoreDetails": "Se alle detaljene her",
+        "TextAddedToCart": "Du har valgt denne gaven",
+        "TextCopyCode": "Legg til gavekoden i handlekurven",
+        "TextCopied": "Mottatt!",
+        "TextError": "Det har oppstått en feil.",
+        "CtaAddPromoCode": "Velg",
+        "UpsellTextBefore": "Du mangler",
+        "UpsellTextAfter": "for å velge denne gaven",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": "&nbsp; kr",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "Basket": {
+            "OutOfStockDesc": "En rupture : Victimes de leur succès.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "HU": {
+        "TextSeuilBefore": "NETTÓ",
+        "TextSeuilAfter": " FT FELETTI VÁSÁRLÁSKOR",
+        "TextMoreDetails": "További részletek",
+        "TextAddedToCart": "Ezt az ajándékot választotta",
+        "TextCopyCode": "Kuponkód a kosárban",
+        "TextCopied": "Másolva!",
+        "TextError": "Hiba történt.",
+        "CtaAddPromoCode": "KIVÁLASZTOM",
+        "UpsellTextBefore": "Már csak",
+        "UpsellTextAfter": "hiányzik ehhez az ajándékhoz",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": " Ft",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "Basket": {
+            "OutOfStockDesc": "Elfogyott: nagy siker volt.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+    },
+    "SE":{
+    "TextSeuilBefore": "Från",
+    "TextSeuilAfter": " kr ex moms",
+    "TextMoreDetails": "Se detaljer",
+    "TextAddedToCart": "Du har valt denna gåva",
+    "TextCopyCode": "Kod att ange i varukorg",
+    "TextCopied": "Kopierat",
+    "TextError": "Något gick fel",
+    "CtaAddPromoCode": "VÄLJ",
+    "UpsellTextBefore": "Bara ",
+    "UpsellTextAfter": " kvar för att få denna gåva",
+    "UpsellPriceBefore": "",
+    "UpsellPriceAfter": "&nbsp; kr",
+    "CurrencyFormat": ",",
+    "ModalConditions": "",
+    "Basket": {
+      "OutOfStockDesc": "En rupture : Victimes de leur succès.",
+      "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+    }
+  },
+  "UK": {
+    "TextSeuilBefore": "Orders over £",
+    "TextSeuilAfter": "&nbsp;(excl. VAT)",
+    "TextMoreDetails": "See details",
+    "TextAddedToCart": "You have chosen this gift.",
+    "TextCopyCode": "Copy code into your cart",
+    "TextCopied": "Copy!",
+    "TextError": "An error has occurred.",
+    "CtaAddPromoCode": "CLAIM",
+    "UpsellTextBefore": "Spend over",
+    "UpsellTextAfter": "to receive the gift!",
+    "UpsellPriceBefore": "£",
+    "UpsellPriceAfter": "&nbsp;(excl. VAT)",
+    "CurrencyFormat": ".",
+    "ModalConditions": "",
+    "Basket": {
+      "OutOfStockDesc": "Breaking news: Victims of their own success.",
+      "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+    }
+  },
+  "SK":{
+        "TextSeuilBefore": "Od",
+        "TextSeuilAfter": ",- € BEZ DPH",
+        "TextMoreDetails": "Viac informácií",
+        "TextAddedToCart": "VYBRAŤ",
+        "TextCopyCode": "PROMO KÓD (uveďte v nákupnom košíku)",
+        "TextCopied": "Kód bol pridaný",
+        "TextError": "Promo kód už bol pridaný do vašej objednávky.<br>Môžete ho zmeniť v košíku.",
+        "PromocodeAdded": "Kód bol pridaný",
+        "PromocodeError": "Promo kód už bol pridaný do vašej objednávky.<br>Môžete ho zmeniť v košíku.",
+        "CtaAddPromoCode": "VYBRAŤ",
+        "UpsellTextBefore": "Už len",
+        "UpsellTextAfter": "aby ste si mohli vybrať darček.",
+        "UpsellPriceBefore": "",
+        "UpsellPriceAfter": ",- € ",
+        "CurrencyFormat": ",",
+        "ModalConditions": "",
+        "Basket": {
+            "OutOfStockDesc": "En rupture : Victimes de leur succès.",
+            "LockedIconName": "/INTERSHOP/static/WFS/RAJA-Site/-/RAJA/fr_FR/03_Events/01_Rajafolies/rajafolies_icon_lock.svg"
+        }
+  }
+  
+    
+}

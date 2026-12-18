@@ -1,0 +1,18 @@
+node_modules/
+dist/
+dist-electron/
+
+.env
+.env.local
+.env.*.local
+
+.DS_Store
+*.log
+
+coverage/
+*.tsbuildinfo
+.data/
+
+# Fichiers locaux non nécessaires
+*.xlsx
+test-raja-parser.mjs

@@ -1,0 +1,641 @@
+.workspace:has(.rajafolies-result) {
+  max-width: 1180px;
+}
+
+.rajafolies-gift-accordion .accordion-title-row strong {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.rajafolies-gift-chevron {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  margin-right: 4px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.rajafolies-gift-accordion[open] .rajafolies-gift-chevron {
+  transform: rotate(225deg);
+}
+
+.rajafolies-import-layout > .status-box {
+  grid-column: 1 / -1;
+}
+
+.rajafolies-tabs {
+  margin-bottom: 16px;
+}
+
+.rajafolies-form-layout > * {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.rajafolies-form-layout > .card {
+  grid-column: 1 / -1;
+}
+
+.rajafolies-image-controls {
+  display: grid;
+  grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);
+  align-items: end;
+  gap: 12px;
+}
+
+.rajafolies-generate-images {
+  min-height: 54px;
+  justify-self: start;
+}
+
+.rajafolies-image-generation-message {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.rajafolies-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 14px;
+}
+
+.rajafolies-form-grid > .field-group {
+  min-width: 0;
+}
+
+.rajafolies-form-grid textarea.json-input {
+  min-height: 112px;
+}
+
+.rajafolies-form-field-wide {
+  grid-column: 1 / -1;
+}
+
+.rajafolies-image-list {
+  display: grid;
+  gap: 10px;
+}
+
+.rajafolies-image-row {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr) 40px;
+  align-items: center;
+  gap: 10px;
+}
+
+.rajafolies-image-preview {
+  display: grid;
+  width: 80px;
+  height: 60px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.rajafolies-image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.rajafolies-image-preview span {
+  padding: 4px;
+  text-align: center;
+}
+
+.rajafolies-image-remove {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  place-items: center;
+}
+
+.rajafolies-add-image {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  justify-self: start;
+}
+
+.rajafolies-file-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.rajafolies-result {
+  --rajafolies: #ff6900;
+  display: grid;
+  width: min(100%, 1120px);
+  gap: 16px;
+  margin: 0 auto;
+}
+
+.rajafolies-card {
+  display: grid;
+  min-width: 0;
+  min-height: 360px;
+  grid-template-columns: minmax(0, 1.8fr) minmax(285px, 0.95fr);
+  overflow: hidden;
+  border: 1px solid #dce2ea;
+  background: #ffffff;
+  box-shadow: 0 3px 12px rgba(16, 24, 40, 0.12);
+}
+
+.rajafolies-card--large {
+  min-height: 400px;
+}
+
+.rajafolies-card--medium {
+  min-height: 300px;
+}
+
+.rajafolies-card--small {
+  min-height: 240px;
+}
+
+.rajafolies-card__visual {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  min-height: 240px;
+  overflow: hidden;
+  place-items: center;
+  background: #f3b84e;
+}
+
+.rajafolies-card__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.rajafolies-card__logo {
+  position: absolute;
+  top: 24px;
+  left: 28px;
+  display: grid;
+  width: 120px;
+  height: 76px;
+  padding: 8px;
+  place-items: center;
+  background: #ffffff;
+  object-fit: contain;
+}
+
+.rajafolies-card__image-fallback {
+  padding: 24px;
+  color: #20242c;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.rajafolies-card__content {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 32px 20px 0;
+  text-align: center;
+}
+
+.rajafolies-card__content h2 {
+  max-width: 300px;
+  margin: 0 auto;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.rajafolies-card__intro {
+  margin: 8px 0 0;
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.rajafolies-card--color {
+  color: var(--rajafolies);
+}
+
+.rajafolies-card__threshold {
+  display: block;
+  margin: 12px 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.rajafolies-card__promo {
+  display: grid;
+  min-height: 122px;
+  align-content: center;
+  justify-items: center;
+  gap: 5px;
+  margin: auto -20px 0;
+  padding: 10px 20px;
+}
+
+.rajafolies-card--background {
+  background-color: #f0f3f9;
+}
+
+.rajafolies-card__promo-label {
+  color: #667085;
+  font-size: 13px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.rajafolies-card__promo-code {
+  display: flex;
+  width: min(100%, 280px);
+  min-height: 42px;
+  overflow: hidden;
+  border: 1px solid var(--rajafolies);
+  border-radius: 24px;
+  background: #ffffff;
+}
+
+.rajafolies-card__promo-code strong {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  color: var(--rajafolies);
+  font-size: 18px;
+}
+
+.rajafolies-card__copy {
+  display: grid;
+  width: 54px;
+  min-height: 42px;
+  flex: 0 0 54px;
+  place-items: center;
+  border: 0;
+  background: var(--rajafolies);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.rajafolies-card__copy:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.rajafolies-card__details {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 0 -20px;
+  border: 0;
+  border-top: 1px solid #e6eaf0;
+  background: #ffffff;
+  color: #2860dc;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rajafolies-card__details span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.rajafolies-modal {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 24px;
+  place-items: center;
+  overflow: auto;
+  border: 0;
+  background: rgba(18, 27, 45, 0.52);
+}
+
+.rajafolies-modal__dialog {
+  position: relative;
+  width: min(100%, 960px);
+  max-height: calc(100dvh - 48px);
+  overflow: auto;
+  padding: 28px 32px 0;
+  background: #ffffff;
+  box-shadow: 0 18px 60px rgba(10, 18, 32, 0.3);
+}
+
+.rajafolies-modal__close {
+  position: absolute;
+  z-index: 1;
+  top: 8px;
+  right: 12px;
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #2860dc;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.rajafolies-modal__header {
+  display: grid;
+  gap: 4px;
+  padding: 0 32px;
+  text-align: center;
+}
+
+.rajafolies-modal--color {
+  color: var(--rajafolies);
+}
+
+.rajafolies-modal__header > strong {
+  font-size: 18px;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.rajafolies-modal__header h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.rajafolies-modal__intro {
+  display: grid;
+  min-height: 60px;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  margin: 16px 16px 20px;
+}
+
+.rajafolies-modal__intro.has-logo {
+  grid-template-columns: 130px minmax(0, 1fr);
+}
+
+.rajafolies-modal__logo {
+  display: grid;
+  width: 120px;
+  min-height: 56px;
+  padding: 6px;
+  place-items: center;
+  border: 1px solid #e0e5ed;
+  object-fit: contain;
+}
+
+.rajafolies-modal__intro p {
+  margin: 0;
+  color: #667085;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.rajafolies-modal__gallery {
+  width: min(100%, 480px);
+  margin: 0 auto 24px;
+}
+
+.rajafolies-modal__gallery-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+}
+
+.rajafolies-modal__gallery-stage.has-multiple {
+  grid-template-columns: 36px minmax(0, 1fr) 36px;
+}
+
+.rajafolies-modal__image-frame {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 1.9;
+  min-height: 180px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid #e8ebf1;
+  background: #ffffff;
+}
+
+.rajafolies-modal__main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.rajafolies-modal__gallery-nav {
+  display: grid;
+  width: 36px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #2860dc;
+  cursor: pointer;
+}
+
+.rajafolies-modal__thumbnails {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+  overflow-x: auto;
+}
+
+.rajafolies-modal__thumbnail {
+  width: 60px;
+  height: 52px;
+  flex: 0 0 60px;
+  padding: 3px;
+  overflow: hidden;
+  border: 1px solid #dce2ea;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.rajafolies-modal__thumbnail.active {
+  border-color: #2860dc;
+  box-shadow: 0 0 0 1px #2860dc;
+}
+
+.rajafolies-modal__thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.rajafolies-modal__empty {
+  color: #667085;
+  font-size: 14px;
+}
+
+.rajafolies-modal__footer {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  margin: 0 -32px;
+  padding: 16px 24px 20px;
+  color: #667085;
+  font-size: 13px;
+  text-align: center;
+}
+
+.rajafolies-modal__footer > strong {
+  color: var(--rajafolies);
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.rajafolies-modal__promo {
+  display: flex;
+  width: min(100%, 320px);
+  min-height: 42px;
+  overflow: hidden;
+  border: 1px solid var(--rajafolies);
+  border-radius: 24px;
+  background: #ffffff;
+  color: var(--rajafolies);
+}
+
+.rajafolies-modal__promo > strong {
+  display: grid;
+  flex: 1;
+  place-items: center;
+  font-size: 16px;
+}
+
+.rajafolies-modal__copy {
+  display: grid;
+  width: 54px;
+  flex: 0 0 54px;
+  place-items: center;
+  border: 0;
+  background: var(--rajafolies);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.rajafolies-modal__conditions {
+  padding: 18px 4px 22px;
+  color: #667085;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.rajafolies-card--border,
+.rajafolies-modal--border {
+  border-color: var(--rajafolies);
+}
+
+.rajafolies-modal--background {
+  background-color: #f0f3f9;
+  color: #667085;
+}
+
+@media (max-width: 720px) {
+  .rajafolies-card,
+  .rajafolies-card--large,
+  .rajafolies-card--medium,
+  .rajafolies-card--small {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rajafolies-card__visual {
+    min-height: clamp(220px, 58vw, 360px);
+  }
+
+  .rajafolies-card__content {
+    padding: 28px 16px 0;
+  }
+
+  .rajafolies-card__promo {
+    margin-right: -16px;
+    margin-left: -16px;
+  }
+
+  .rajafolies-card__details {
+    margin-right: -16px;
+    margin-left: -16px;
+  }
+
+  .rajafolies-modal {
+    padding: 8px;
+  }
+
+  .rajafolies-modal__dialog {
+    max-height: calc(100dvh - 16px);
+    padding: 38px 16px 0;
+  }
+
+  .rajafolies-modal__header {
+    padding: 0 18px;
+  }
+
+  .rajafolies-modal__header > strong {
+    font-size: 15px;
+  }
+
+  .rajafolies-modal__intro {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 10px;
+    margin: 16px 0;
+    text-align: center;
+  }
+
+  .rajafolies-modal__gallery-stage {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+
+  .rajafolies-modal__gallery-stage.has-multiple {
+    grid-template-columns: 28px minmax(0, 1fr) 28px;
+  }
+
+  .rajafolies-modal__gallery-nav {
+    width: 28px;
+  }
+
+  .rajafolies-modal__image-frame {
+    aspect-ratio: 1.25;
+    min-height: 150px;
+  }
+
+  .rajafolies-modal__footer {
+    margin-right: -16px;
+    margin-left: -16px;
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .rajafolies-image-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
