@@ -12,6 +12,7 @@ dist-electron/
 coverage/
 *.tsbuildinfo
 .data/
+.vercel/
 
 # Fichiers locaux non nécessaires
 *.xlsx

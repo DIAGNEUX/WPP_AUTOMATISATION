@@ -22,3 +22,9 @@ MiniCorner ne vérifie pas les identifiants par rapport à un catalogue existant
 ## Avant publication
 
 Les fichiers `.env` et `.data/` sont ignorés par Git. Cela ne retire pas les fichiers déjà suivis ou présents dans l'historique : vérifier le contenu et l'historique du dépôt avant tout envoi, ainsi que l'autorisation de l'entreprise.
+
+## Déploiement Vercel
+
+Importer le dépôt Git avec le framework Vite. La commande de build est `npm run build` et le dossier de sortie est `dist`. Le fichier `vercel.json` permet l'accès direct aux pages de l'application.
+
+Le déploiement est une application statique : il ne démarre pas le serveur local des agents.
